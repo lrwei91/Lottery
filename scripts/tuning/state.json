@@ -127,16 +127,80 @@
         "gainRel": 0.0481
       },
       "backtestOut": "scratch/auto-tune/2026-11-18-cold-RECENT-FREQ-CONFIG-underHalfPenalty-up.json"
+    },
+    {
+      "at": "2026-12-16T14:12:35.211Z",
+      "strategy": "hot",
+      "strategyLabel": "热号优先",
+      "param": "HOT_COLD_CONFIG.hotRatio",
+      "oldValue": 1.25,
+      "newValue": 1.3,
+      "trigger": {
+        "strategy": "hot",
+        "windowA": {
+          "issues": [
+            "26103",
+            "26136"
+          ],
+          "mean": 0.772,
+          "bestMean": 1.32,
+          "ratio": 0.585
+        },
+        "windowB": {
+          "issues": [
+            "26099",
+            "26124"
+          ],
+          "mean": 0.908,
+          "bestMean": 1.64,
+          "ratio": 0.553
+        },
+        "diagnosis": {
+          "frontMean": 0.55,
+          "backMean": 0.15,
+          "bestFrontMean": 0.8,
+          "bestBackMean": 0.1,
+          "driver": "前区"
+        }
+      },
+      "validation": {
+        "baseVal": {
+          "periodRate": 0.30277777777777776,
+          "ticketRate": 0.06722222222222222,
+          "front3Rate": 0.016666666666666666,
+          "back2Rate": 0.012222222222222223
+        },
+        "candVal": {
+          "periodRate": 0.3138888888888889,
+          "ticketRate": 0.07166666666666667,
+          "front3Rate": 0.01611111111111111,
+          "back2Rate": 0.013888888888888888
+        },
+        "baseHoldout": {
+          "periodRate": 0.2972222222222222,
+          "ticketRate": 0.06777777777777778,
+          "front3Rate": 0.010277777777777778,
+          "back2Rate": 0.015277777777777777
+        },
+        "candHoldout": {
+          "periodRate": 0.2972222222222222,
+          "ticketRate": 0.06944444444444445,
+          "front3Rate": 0.01138888888888889,
+          "back2Rate": 0.015
+        },
+        "gainRel": 0.0367
+      },
+      "backtestOut": "scratch/auto-tune/2026-12-16-hot-HOT-COLD-CONFIG-hotRatio-up.json"
     }
   ],
   "cooldownDays": 7,
-  "lastAdoptedAt": "2026-11-18T14:03:00.347Z",
-  "lastRun": "2026-11-18T13:58:33.557Z",
+  "lastAdoptedAt": "2026-12-16T14:12:35.211Z",
+  "lastRun": "2026-12-16T14:08:14.062Z",
   "version": 1,
   "knobFailures": {
-    "STRATEGY_WEIGHTS.hot.statusBonus.hot": 0,
-    "HOT_COLD_CONFIG.hotRatio": 1,
-    "RECENT_FREQ_CONFIG.underHalfPenalty": 0,
+    "STRATEGY_WEIGHTS.hot.statusBonus.hot": 1,
+    "HOT_COLD_CONFIG.hotRatio": 0,
+    "RECENT_FREQ_CONFIG.underHalfPenalty": 1,
     "STRATEGY_WEIGHTS.cold.statusBonus.cold": 1,
     "HOT_COLD_CONFIG.coldRatio": 1
   }

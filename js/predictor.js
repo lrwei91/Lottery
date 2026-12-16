@@ -40,7 +40,7 @@
 
   const HOT_COLD_CONFIG = {
     predictorWindow: 120,
-    hotRatio: 1.25,
+    hotRatio: 1.3,
     coldRatio: 0.75,
     minFrontGroup: 4,
     minBackGroup: 2
